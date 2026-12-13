@@ -10,7 +10,8 @@ This repository holds public releases only, not the source code.
 ## Features
 
 - Moments from this day in earlier years, milestones and busy days
-- Browse by date or by folder, with a photos or videos filter
+- Browse a timeline or your folders, with a photos or videos filter
+- Long-press a video to play any version of it on your server
 - Favourites, and a separate profile for each person in your Plex Home
 - Send a photo or video to another Reminisce device on your network
 - On phones and tablets, share to other apps or download to your gallery
@@ -24,11 +25,11 @@ This repository holds public releases only, not the source code.
 ## Download
 
 Get the latest APK from [Releases](https://github.com/ZainAjam/Reminisce-releases/releases).
-The current version is **0.5.0 (pre-release)**.
+The current version is **0.6.0 (pre-release)**.
 
 ## Install
 
-Download `Reminisce-0.5.0-release.apk` and sideload it. Android may ask you to allow installs
+Download `Reminisce-0.6.0-release.apk` and sideload it. Android may ask you to allow installs
 from the app you opened it with.
 
 If you already have a test copy signed with a different key, uninstall it first, then sign in

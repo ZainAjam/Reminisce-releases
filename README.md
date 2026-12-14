@@ -15,8 +15,9 @@ This repository holds public releases only, not the source code.
 - Browse a timeline or your folders, with a photos or videos filter
 - Long-press a video that has several versions on your server to play any of them
 - Favourites, and a separate profile for each person in your Plex Home
-- Send a photo or video to another Reminisce device on your network
-- On phones and tablets, share to other apps or download to your gallery
+- Share a photo or video as a link or as the file itself, to another Reminisce device on your
+  network
+- On phones and tablets, share either one to other apps, or download to your gallery
 - Cast from your phone or tablet to a Chromecast or a TV with Cast built in
 - Check for a newer version from Settings
 - Sign in with Google on phones and tablets, through Plex's sign-in page, or with a link code;
@@ -30,11 +31,11 @@ This repository holds public releases only, not the source code.
 ## Download
 
 Get the latest APK from [Releases](https://github.com/ZainAjam/Reminisce-releases/releases).
-The current version is **1.0.0**, the first stable version.
+The current version is **1.1.0**.
 
 ## Install
 
-Download `Reminisce-1.0.0-release.apk` and sideload it. Android may ask you to allow installs
+Download `Reminisce-1.1.0-release.apk` and sideload it. Android may ask you to allow installs
 from the app you opened it with.
 
 If you already have a test copy signed with a different key, uninstall it first, then sign in
@@ -48,6 +49,7 @@ display over other apps.
 
 - Servers are reached over HTTPS only. Your Plex sign-in is encrypted on the device.
 - On phones and tablets you sign in on Plex's own page; the app never sees your password.
-- Messages between Reminisce devices on your network aren't encrypted.
+- Messages and files sent between Reminisce devices on your network aren't encrypted.
+- A file is only transferred once it is accepted on the other device.
 - Google's Cast library sends usage data to Google.
 - **Check for updates** asks GitHub for the list of releases, only when you press it.

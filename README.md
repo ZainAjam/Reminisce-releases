@@ -11,6 +11,12 @@ This repository holds public releases only, not the source code.
 
 The pictures and names are stand-ins, drawn for these screenshots. No real photos are shown.
 
+### Android TV
+
+| Moments | Timeline |
+| --- | --- |
+| <img src="screenshots/tv-moments.png" alt="Moments on a TV" width="420"> | <img src="screenshots/tv-timeline.png" alt="Timeline on a TV" width="420"> |
+
 ### Phone
 
 | Moments | Timeline | Share |

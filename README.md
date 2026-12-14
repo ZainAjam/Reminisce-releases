@@ -51,7 +51,7 @@ The pictures and names are stand-ins, drawn for these screenshots. No real photo
 **Share**
 
 - Share a photo or video as a link or as the file itself, to another Reminisce device on your
-  network
+  network, chosen from a scrolling list
 - On phones and tablets, share either one to other apps, or download to your gallery
 - Cast from your phone or tablet to a Chromecast or a TV with Cast built in
 - Optionally receive shares while the app is closed
@@ -62,7 +62,7 @@ The pictures and names are stand-ins, drawn for these screenshots. No real photo
   separate sign-ins for friends
 - Sign in with Google on phones and tablets, through Plex's sign-in page, or with a link code;
   a TV uses a link code
-- Check for a newer version from Settings
+- Check for a newer version from Settings, and download and install it there
 
 Most options are one press away: hold **OK** on a TV, or touch and hold on a phone or tablet.
 
@@ -74,15 +74,19 @@ Most options are one press away: hold **OK** on a TV, or touch and hold on a pho
 ## Download
 
 Get the latest APK from [Releases](https://github.com/ZainAjam/Reminisce-releases/releases).
-The current version is **1.1.0**.
+The current version is **1.2.0**.
 
 ## Install
 
-Download `Reminisce-1.1.0-release.apk` and sideload it. Android may ask you to allow installs
+Download `Reminisce-1.2.0-release.apk` and sideload it. Android may ask you to allow installs
 from the app you opened it with.
 
 If you already have a test copy signed with a different key, uninstall it first, then sign in
 again.
+
+From 1.2.0, **Settings > Check for updates** installs later versions for you. The first time,
+the device asks you to allow Reminisce to install apps. From 1.1.0 or earlier, install 1.2.0
+by hand.
 
 Receiving shares while the app is closed is off to begin with. To use it, turn on **Receive
 shares when closed** in Settings. For share pop-ups on Android TV, also allow Reminisce to
@@ -95,4 +99,5 @@ display over other apps.
 - Messages and files sent between Reminisce devices on your network aren't encrypted.
 - A file is only transferred once it is accepted on the other device.
 - Google's Cast library sends usage data to Google.
-- **Check for updates** asks GitHub for the list of releases, only when you press it.
+- **Check for updates** asks GitHub for the list of releases, and downloads a newer one from
+  GitHub, only when you press it.

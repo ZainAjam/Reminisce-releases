@@ -7,21 +7,58 @@ supported by Plex.
 
 This repository holds public releases only, not the source code.
 
+## Screenshots
+
+The pictures and names are stand-ins, drawn for these screenshots. No real photos are shown.
+
+### Phone
+
+| Moments | Timeline | Share |
+| --- | --- | --- |
+| <img src="screenshots/phone-moments.png" alt="Moments on a phone" width="240"> | <img src="screenshots/phone-timeline.png" alt="Timeline on a phone" width="240"> | <img src="screenshots/phone-share.png" alt="Sharing a photo from a phone" width="240"> |
+
+### Tablet
+
+| Moments | Timeline |
+| --- | --- |
+| <img src="screenshots/tablet-moments.png" alt="Moments on a tablet" width="360"> | <img src="screenshots/tablet-timeline.png" alt="Timeline on a tablet" width="360"> |
+
 ## Features
 
-- Moments from this day in earlier years, milestones and busy days, in rows you can rearrange
+**Rediscover**
+
+- Moments from this day and the days around it in earlier years, this month, milestones,
+  videos, busy days and a daily surprise, in rows you can rearrange
 - Albums shared by everyone on your server, created and deleted by its owner, which you can
   also show as rows of Moments
-- Browse a timeline or your folders, with a photos or videos filter
+- Favourites, kept separately for each account
+
+**Browse and watch**
+
+- A timeline with **Jump to year** and newest or oldest first, or your folders as they are on
+  the server
+- A photos or videos filter
+- Full-screen photos and videos; videos your device can't play are converted by your server
 - Long-press a video that has several versions on your server to play any of them
-- Favourites, and a separate profile for each person in your Plex Home
+- File details for any photo or video: folder, size, dimensions, dates and camera settings
+
+**Share**
+
 - Share a photo or video as a link or as the file itself, to another Reminisce device on your
   network
 - On phones and tablets, share either one to other apps, or download to your gallery
 - Cast from your phone or tablet to a Chromecast or a TV with Cast built in
-- Check for a newer version from Settings
+- Optionally receive shares while the app is closed
+
+**Your household**
+
+- A profile for each person in your Plex Home, with their Plex PIN if they have one, and
+  separate sign-ins for friends
 - Sign in with Google on phones and tablets, through Plex's sign-in page, or with a link code;
   a TV uses a link code
+- Check for a newer version from Settings
+
+Most options are one press away: hold **OK** on a TV, or touch and hold on a phone or tablet.
 
 ## Requirements
 

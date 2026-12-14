@@ -19,6 +19,8 @@ This repository holds public releases only, not the source code.
 - On phones and tablets, share to other apps or download to your gallery
 - Cast from your phone or tablet to a Chromecast or a TV with Cast built in
 - Check for a newer version from Settings
+- Sign in with Google on phones and tablets, through Plex's sign-in page, or with a link code;
+  a TV uses a link code
 
 ## Requirements
 
@@ -28,11 +30,11 @@ This repository holds public releases only, not the source code.
 ## Download
 
 Get the latest APK from [Releases](https://github.com/ZainAjam/Reminisce-releases/releases).
-The current version is **0.9.0 (pre-release)**.
+The current version is **1.0.0**, the first stable version.
 
 ## Install
 
-Download `Reminisce-0.9.0-release.apk` and sideload it. Android may ask you to allow installs
+Download `Reminisce-1.0.0-release.apk` and sideload it. Android may ask you to allow installs
 from the app you opened it with.
 
 If you already have a test copy signed with a different key, uninstall it first, then sign in
@@ -45,6 +47,7 @@ display over other apps.
 ## Privacy
 
 - Servers are reached over HTTPS only. Your Plex sign-in is encrypted on the device.
+- On phones and tablets you sign in on Plex's own page; the app never sees your password.
 - Messages between Reminisce devices on your network aren't encrypted.
 - Google's Cast library sends usage data to Google.
 - **Check for updates** asks GitHub for the list of releases, only when you press it.
